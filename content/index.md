@@ -1,6 +1,6 @@
 ---
-title: Welcome to Quartz
+title: Rats' Garden
+draft: false
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+Welcome, guests! We are Ratbase. Rats build and rats write texts here.
