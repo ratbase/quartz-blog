@@ -14,8 +14,7 @@ export default ((opts?: Options) => {
     return (
       <footer class={`${displayClass ?? ""}`}>
         <p>
-          {i18n(cfg.locale).components.footer.createdWith}{" "}
-          <a href="https://quartz.jzhao.xyz/">Quartz v{version}</a> © {year}
+          <h4>Rat Base 🐁</h4>
         </p>
         <ul>
           {Object.entries(links).map(([text, link]) => (
@@ -24,6 +23,9 @@ export default ((opts?: Options) => {
             </li>
           ))}
         </ul>
+        <p>
+          Crafted with <a href="https://quartz.jzhao.xyz/">Quartz v{version}</a> © {year} ❣️
+        </p>
       </footer>
     )
   }
